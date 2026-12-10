@@ -30,6 +30,7 @@ public class Atleta {
     @Column(nullable = false)
     private String apellido;
 
+
     @Column(nullable = false, unique = true)
     private String correoElectronico;
 
